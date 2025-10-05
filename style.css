@@ -1,0 +1,99 @@
+/* Root theme variables */
+:root {
+  --bg-color: #1e1e2f
+  --text-color: #fff;
+  --container-bg: #2c2c3e;
+  --display-bg: #111;
+  --btn-bg: #4caf50;
+  --btn-hover: #45a049;
+}
+
+/* Light theme overrides */
+.light-theme {
+  --bg-color: #f7eded;
+  --text-color: #ece6e6;
+  --container-bg: #e01e1e;
+  --display-bg: #421414;
+  --btn-bg: #2196f3;
+  --btn-hover: #0b7dda;
+}
+
+/* General styling */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  background: var(--container-bg);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(37, 19, 19, 0.3);
+  transition: background 0.3s;
+}
+
+/* Display */
+#display {
+  font-size: 3rem;
+  letter-spacing: 2px;
+  margin: 20px 0;
+  background: var(--display-bg);
+  padding: 20px 40px;
+  border-radius: 10px;
+}
+
+/* Buttons */
+button {
+  background: var(--btn-bg);
+  color: black;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: var(--btn-hover);
+}
+
+#stopBtn {
+  background: #f44336;
+}
+
+#stopBtn:hover {
+  background: #da190b;
+}
+
+#resetBtn {
+  background: #ff9800;
+}
+
+#resetBtn:hover {
+  background: #e68900;
+}
+
+/* Theme toggle button */
+.theme-btn {
+  margin-top: 20px;
+  background: transparent;
+  border: 2px solid var(--text-color);
+  color: var(--text-color);
+  transition: 0.3s;
+}
+
+.theme-btn:hover {
+  background: var(--text-color);
+  color: var(--bg-color);
+}
